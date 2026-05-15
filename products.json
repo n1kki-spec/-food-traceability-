@@ -232,5 +232,177 @@
       }
     ],
     "conclusion": "产自长白山原始林区，蜜源纯净，检测显示无任何添加物，品质优异，适合长期食用。"
-  }
+  },
+  {
+  "id": "FD20240036",
+  "name": "儿童营养肉松",
+  "category": "肉制品",
+  "code": "FD20240036",
+  "batch": "RS-2408C",
+  "traceCode": "6934567890123",
+  "origin": "福建省漳州市龙海区",
+  "productionDate": "2024-08-01",
+  "expiryDate": "2025-08-01",
+  "weight": "100g×2罐",
+  "manufacturer": "漳州小贝乐食品有限公司",
+  "certifications": ["ISO9001", "HACCP", "婴幼儿辅助食品生产许可"],
+  "scanCount": 765,
+  "tests": [
+    {
+      "item": "亚硝酸盐",
+      "value": "未检出",
+      "standard": "≤2mg/kg",
+      "result": "合格"
+    },
+    {
+      "item": "菌落总数",
+      "value": "3500 CFU/g",
+      "standard": "≤10000 CFU/g",
+      "result": "合格"
+    },
+    {
+      "item": "大肠菌群",
+      "value": "<10 CFU/g",
+      "standard": "≤40 CFU/g",
+      "result": "合格"
+    },
+    {
+      "item": "沙门氏菌",
+      "value": "未检出",
+      "standard": "不得检出",
+      "result": "合格"
+    },
+    {
+      "item": "蛋白质含量",
+      "value": "38.5g/100g",
+      "standard": "≥25g/100g",
+      "result": "合格"
+    }
+  ],
+  "logistics": [
+    {
+      "type": "production",
+      "time": "2024-08-01 08:30",
+      "location": "龙海区小贝乐生产车间",
+      "status": "原料处理与炒松完成"
+    },
+    {
+      "type": "inspection",
+      "time": "2024-08-02 15:00",
+      "location": "漳州市产品质量检验所",
+      "status": "微生物与理化检测合格"
+    },
+    {
+      "type": "storage",
+      "time": "2024-08-04 10:00",
+      "location": "龙海区成品仓库",
+      "status": "罐装密封，恒温入库"
+    },
+    {
+      "type": "transit",
+      "time": "2024-08-07 06:00",
+      "location": "物流干线（福建-浙江）",
+      "status": "常温运输，防潮防晒"
+    },
+    {
+      "type": "arrival",
+      "time": "2024-08-10 12:30",
+      "location": "杭州市余杭区配送中心",
+      "status": "到货验收合格"
+    },
+    {
+      "type": "retail",
+      "time": "2024-08-12 09:00",
+      "location": "杭州孩子王门店",
+      "status": "上架销售"
+    }
+  ],
+  "conclusion": "该产品专为儿童设计，选用优质猪后腿瘦肉，低温炒制，检测结果显示无添加防腐剂及色素，各项微生物指标远优于国标，可安心给宝宝食用。"
+},
+{
+  "id": "FD20240042",
+  "name": "有机纯豆浆粉",
+  "category": "饮料",
+  "code": "FD20240042",
+  "batch": "DJ-2409G",
+  "traceCode": "6945678901234",
+  "origin": "江苏省徐州市铜山区",
+  "productionDate": "2024-09-05",
+  "expiryDate": "2026-03-05",
+  "weight": "400g/袋",
+  "manufacturer": "徐州绿源植物蛋白科技有限公司",
+  "certifications": ["有机产品认证", "非转基因认证", "ISO22000"],
+  "scanCount": 1387,
+  "tests": [
+    {
+      "item": "蛋白质含量",
+      "value": "42.1g/100g",
+      "standard": "≥35g/100g",
+      "result": "合格"
+    },
+    {
+      "item": "脲酶活性",
+      "value": "阴性",
+      "standard": "应为阴性",
+      "result": "合格"
+    },
+    {
+      "item": "铅（Pb）",
+      "value": "0.04mg/kg",
+      "standard": "≤0.5mg/kg",
+      "result": "合格"
+    },
+    {
+      "item": "黄曲霉毒素B1",
+      "value": "未检出",
+      "standard": "≤5μg/kg",
+      "result": "合格"
+    },
+    {
+      "item": "菌落总数",
+      "value": "6200 CFU/g",
+      "standard": "≤30000 CFU/g",
+      "result": "合格"
+    }
+  ],
+  "logistics": [
+    {
+      "type": "production",
+      "time": "2024-09-05 09:00",
+      "location": "徐州铜山绿源工厂",
+      "status": "非转基因大豆经脱皮、微粉化加工完成"
+    },
+    {
+      "type": "inspection",
+      "time": "2024-09-06 16:00",
+      "location": "徐州市食品检测中心",
+      "status": "全项目型式检验合格"
+    },
+    {
+      "type": "storage",
+      "time": "2024-09-08 11:00",
+      "location": "铜山成品仓库",
+      "status": "铝膜袋充氮包装，常温保存"
+    },
+    {
+      "type": "transit",
+      "time": "2024-09-12 07:30",
+      "location": "快递干线（徐州-武汉）",
+      "status": "整车运输，防压防潮"
+    },
+    {
+      "type": "arrival",
+      "time": "2024-09-15 09:45",
+      "location": "武汉市东西湖区前置仓",
+      "status": "到货扫描，外箱完好"
+    },
+    {
+      "type": "retail",
+      "time": "2024-09-17 10:00",
+      "location": "武汉中百仓储超市",
+      "status": "上架销售"
+    }
+  ],
+  "conclusion": "该豆浆粉采用有机非转基因大豆，纯物理研磨工艺，不添加蔗糖及香精。检测证实蛋白质含量丰富，卫生指标严格达标，适合全家饮用。"
+}
 ]
