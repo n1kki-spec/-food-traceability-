@@ -1,0 +1,236 @@
+[
+  {
+    "id": "FD20240001",
+    "name": "五常有机大米",
+    "category": "粮食加工品",
+    "code": "FD20240001",
+    "batch": "WUCHANG-2403A",
+    "traceCode": "6901234567890",
+    "origin": "黑龙江省哈尔滨市五常市龙凤山镇",
+    "productionDate": "2024-03-15",
+    "expiryDate": "2025-09-15",
+    "weight": "5kg/袋",
+    "manufacturer": "五常市金谷粮食加工有限公司",
+    "certifications": ["有机产品认证", "地理标志产品", "ISO22000"],
+    "scanCount": 1289,
+    "tests": [
+      {
+        "item": "黄曲霉毒素B1",
+        "value": "未检出",
+        "standard": "≤10μg/kg",
+        "result": "合格"
+      },
+      {
+        "item": "重金属镉",
+        "value": "0.02mg/kg",
+        "standard": "≤0.2mg/kg",
+        "result": "合格"
+      },
+      {
+        "item": "农药残留",
+        "value": "未检出",
+        "standard": "不得检出",
+        "result": "合格"
+      }
+    ],
+    "logistics": [
+      {
+        "type": "production",
+        "time": "2024-03-15 10:00",
+        "location": "五常市金谷加工厂",
+        "status": "生产包装完成"
+      },
+      {
+        "type": "inspection",
+        "time": "2024-03-16 14:30",
+        "location": "哈尔滨市质检中心",
+        "status": "出厂检验合格"
+      },
+      {
+        "type": "storage",
+        "time": "2024-03-18 09:00",
+        "location": "沈阳中转仓库",
+        "status": "入库待发运"
+      },
+      {
+        "type": "transit",
+        "time": "2024-03-22 08:00",
+        "location": "干线冷链运输",
+        "status": "在途运输中（京哈高速）"
+      },
+      {
+        "type": "arrival",
+        "time": "2024-03-25 17:20",
+        "location": "北京朝阳区配送中心",
+        "status": "到达目的地仓库"
+      },
+      {
+        "type": "retail",
+        "time": "2024-03-28 11:00",
+        "location": "朝阳区华润万家超市",
+        "status": "上架销售"
+      }
+    ],
+    "conclusion": "该产品为正规渠道生产，所有检测指标均符合国家标准，物流全程可追溯，请放心食用。"
+  },
+  {
+    "id": "FD20240015",
+    "name": "高原纯牛奶",
+    "category": "乳制品",
+    "code": "FD20240015",
+    "batch": "XN-2405B",
+    "traceCode": "6912345678901",
+    "origin": "云南省大理白族自治州洱源县",
+    "productionDate": "2024-05-10",
+    "expiryDate": "2025-02-10",
+    "weight": "250ml×12盒",
+    "manufacturer": "大理高原牧场乳业有限公司",
+    "certifications": ["HACCP认证", "绿色食品", "学生饮用奶认证"],
+    "scanCount": 954,
+    "tests": [
+      {
+        "item": "蛋白质含量",
+        "value": "3.4g/100ml",
+        "standard": "≥2.9g/100ml",
+        "result": "合格"
+      },
+      {
+        "item": "菌落总数",
+        "value": "8000 CFU/ml",
+        "standard": "≤50000 CFU/ml",
+        "result": "合格"
+      },
+      {
+        "item": "三聚氰胺",
+        "value": "未检出",
+        "standard": "不得检出",
+        "result": "合格"
+      },
+      {
+        "item": "抗生素残留",
+        "value": "未检出",
+        "standard": "不得检出",
+        "result": "合格"
+      }
+    ],
+    "logistics": [
+      {
+        "type": "production",
+        "time": "2024-05-10 08:00",
+        "location": "大理洱源牧场",
+        "status": "挤奶后急冷至4℃"
+      },
+      {
+        "type": "inspection",
+        "time": "2024-05-10 16:30",
+        "location": "大理乳业化验室",
+        "status": "原料乳验收合格"
+      },
+      {
+        "type": "storage",
+        "time": "2024-05-11 10:00",
+        "location": "超高温灭菌车间",
+        "status": "灭菌灌装完成"
+      },
+      {
+        "type": "transit",
+        "time": "2024-05-13 06:00",
+        "location": "冷链运输（昆渝高速）",
+        "status": "冷藏运输，温度2-6℃"
+      },
+      {
+        "type": "arrival",
+        "time": "2024-05-15 12:00",
+        "location": "重庆江北区冷库",
+        "status": "到货验收，温度达标"
+      },
+      {
+        "type": "retail",
+        "time": "2024-05-17 09:00",
+        "location": "永辉超市观音桥店",
+        "status": "上架销售"
+      }
+    ],
+    "conclusion": "奶源来自高原牧场，灭菌工艺可靠，全程冷链运输，各项指标优于国标，可安全饮用。"
+  },
+  {
+    "id": "FD20240028",
+    "name": "长白山椴树蜜",
+    "category": "蜂产品",
+    "code": "FD20240028",
+    "batch": "CBS-2407F",
+    "traceCode": "6923456789012",
+    "origin": "吉林省延边朝鲜族自治州安图县",
+    "productionDate": "2024-07-02",
+    "expiryDate": "2026-07-02",
+    "weight": "500g/瓶",
+    "manufacturer": "长白山原生蜂业合作社",
+    "certifications": ["有机蜂蜜认证", "原产地保护", "欧盟有机标准"],
+    "scanCount": 2156,
+    "tests": [
+      {
+        "item": "蔗糖含量",
+        "value": "2.1%",
+        "standard": "≤5%",
+        "result": "合格"
+      },
+      {
+        "item": "水分",
+        "value": "18%",
+        "standard": "≤20%",
+        "result": "合格"
+      },
+      {
+        "item": "抗生素残留",
+        "value": "未检出",
+        "standard": "不得检出",
+        "result": "合格"
+      },
+      {
+        "item": "淀粉酶活性",
+        "value": "12.8 mL/(g·h)",
+        "standard": "≥8 mL/(g·h)",
+        "result": "合格"
+      }
+    ],
+    "logistics": [
+      {
+        "type": "production",
+        "time": "2024-07-02 07:30",
+        "location": "安图县万宝镇蜂场",
+        "status": "蜂蜜采收"
+      },
+      {
+        "type": "inspection",
+        "time": "2024-07-03 14:00",
+        "location": "延边州食品检测中心",
+        "status": "理化指标全项检验合格"
+      },
+      {
+        "type": "storage",
+        "time": "2024-07-06 11:00",
+        "location": "安图县合作社仓库",
+        "status": "成品入库，低温保存"
+      },
+      {
+        "type": "transit",
+        "time": "2024-07-10 09:30",
+        "location": "快递干线（长春-上海）",
+        "status": "常温运输，防震包装"
+      },
+      {
+        "type": "arrival",
+        "time": "2024-07-13 16:45",
+        "location": "上海市松江区云仓",
+        "status": "签收并抽检确认"
+      },
+      {
+        "type": "retail",
+        "time": "2024-07-15 10:00",
+        "location": "盒马鲜生上海长宁店",
+        "status": "上架销售"
+      }
+    ],
+    "conclusion": "产自长白山原始林区，蜜源纯净，检测显示无任何添加物，品质优异，适合长期食用。"
+  }
+]
